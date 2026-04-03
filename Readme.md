@@ -1,7 +1,7 @@
 # Project 4 Reverse Engineering Report: Helios
 
 *   **Project Name:** Helios
-*   **Repository:** (#https://github.com/snoglobe/helios)
+*   **Repository:** https://github.com/snoglobe/helios
 *   **Project Category:** Autonomous ML Research Agent / Experiment Orchestration
 *   **Deadline:** April 3rd, 2026
 
